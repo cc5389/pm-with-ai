@@ -1,6 +1,6 @@
 # Orchestra — budget-aware model routing
 
-A class-project prototype with a complete request/policy UI, deterministic Agent 1, an explainable Agent 2, persistent SQLite history, and no required paid API. The project lives in `pm-with-ai`; it is independent of the neighboring robotics repository.
+A class-project prototype with a complete request/policy UI, deterministic Agent 1, an explainable Agent 2, persistent SQLite history, and no required paid API. The project lives in `pm-with-ai`; it is independent of the neighboring robotics repository. Run the commands below from the repository root (the folder that contains `package.json`).
 
 ## Run
 
